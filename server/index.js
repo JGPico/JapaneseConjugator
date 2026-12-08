@@ -39,4 +39,4 @@ app.get('/setup', async (req, res) => {
 });
 
 const PORT = process.env.PORT || 1337;
-app.listen(PORT, () => console.log(`Japanese Conjugator App available on http://localhost:${PORT}`));
+app.listen(PORT, () => console.log(`Japanese Conjugator App backend available on http://localhost:${PORT}`));
